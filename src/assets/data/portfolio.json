@@ -1,6 +1,6 @@
 [
   {
-    "title": "Maahak - Android Version",
+    "title": "Maahak - Tracking Menstrual Cycle",
     "description": "A fully offline app for tracking your menstrual cycle, daily symptoms, and moods, available entirely in Persian for Android.",
     "link": [
       {
@@ -34,7 +34,7 @@
     ]
   },
   {
-    "title": "Khodban - Android Version",
+    "title": "Khodban - Managing Vehicle Maintenance",
     "description": "Offline-first React Native app for managing vehicle maintenance. No registration, no login, no backend. All data stays on-device in SQLite.\nLog refueling, periodic services, vehicle expenses, and set odometer/date",
     "link": [
       {
@@ -44,6 +44,10 @@
       {
         "title": "Get it on Bazaar",
         "url": "https://cafebazaar.ir/app/xyz.nateghi.khodban?l=en"
+      },
+      {
+        "title": "Get it on Myket",
+        "url": "https://myket.ir/app/xyz.nateghi.khodban"
       }
     ],
     "tags": [
@@ -66,9 +70,14 @@
     ]
   },
   {
-    "title": "Yadli - Web Version",
+    "title": "Yadli - Online Managing Vehicle Maintenance",
     "description": "Yadli is an application for tracking mileage, fuel consumption, and fuel costs. With this app, you can monitor vehicle expenses, maintenance services, refuelings, fuel efficiency, and gasoline prices. It is a multilingual application—supporting both English and Persian—developed as a PWA (Progressive Web App) to ensure a smooth mobile experience. I developed the entire application, including both the back-end and front-end components.",
-    "link": null,
+    "link": [
+      {
+        "title": "GitHub",
+        "url": "https://github.com/AminNateghi/yadli"
+      }
+    ],
     "tags": [
       "Nest",
       "Postgres",
