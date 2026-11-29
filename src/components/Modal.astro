@@ -1,5 +1,7 @@
 ---
 import IconClose from "@assets/images/icon-close.svg";
+import IconLeft from "@assets/images/icon-arrow-left.svg";
+import IconRight from "@assets/images/icon-arrow-right.svg";
 import { getLocaleFromUrl, useTranslations } from "@i18n/utils";
 
 const locale = getLocaleFromUrl(Astro.url);
@@ -10,29 +12,30 @@ const t = useTranslations(locale);
   <div class="overlay" data-overlay></div>
 
   <section class="modal">
-    <button type="button" class="modal-close-btn" data-modal-close-btn>
-      <IconClose />
-    </button>
-
+    <div class="modal-actions">
+      <button type="button" class="modal-actions-btn" data-modal-close-btn>
+        <IconClose />
+      </button>
+      <button
+        class="modal-actions-btn"
+        data-slider-prev
+        aria-label={t("modal.prev")}
+        type="button"
+      >
+        <IconLeft width={25} height={25} />
+      </button>
+      <button
+        class="modal-actions-btn"
+        data-slider-next
+        aria-label={t("modal.next")}
+        type="button"
+      >
+        <IconRight width={25} height={25} />
+      </button>
+    </div>
     <div class="modal-content">
       <div class="slider" data-slider>
-        <button
-          class="slider-btn prev"
-          data-slider-prev
-          aria-label={t("modal.prev")}
-          type="button"
-        >
-          &#9664;
-        </button>
         <div class="slider-track" data-slider-track></div>
-        <button
-          class="slider-btn next"
-          data-slider-next
-          aria-label={t("modal.next")}
-          type="button"
-        >
-          &#9654;
-        </button>
       </div>
     </div>
   </section>
