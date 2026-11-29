@@ -15,7 +15,7 @@
   {
     "title": "PoolPal™ Corp.",
     "type": "Full-time | Remote | Toronto, Ontario, Canada",
-    "date": "Feb 2023 — Nov 2025",
+    "date": "Feb 2023 — Feb 2025",
     "description": "This company specializes in the maintenance and monitoring of commercial and institutional swimming pools. This project involved the development of a comprehensive system, encompassing both administrative and customer-facing functionalities. Each section underwent independent design and implementation, ensuring a tailored and optimized user experience for both internal staff and external clients.",
     "tags": [
       "ReactJS",
@@ -31,7 +31,7 @@
   {
     "title": "Peekage",
     "type": "Full-time | Remote | Toronto, Ontario, Canada",
-    "date": "Jun 2022 — Dec 2023",
+    "date": "Jun 2022 — Jan 2023",
     "description": "This company specializes in distributing product test samples to selected customers and gathering feedback on their user experience. The software facilitates the entire process—from the distribution of test samples and the collection of user feedback (via various types of questions) to the generation of reports for manufacturers. It also supports collaboration with marketers to target specific audiences and enables two-way communication with consumers. Key features of the project include a dedicated panel for marketing users, the ability to define campaigns, and the visualization of initial feedback metrics.",
     "tags": [
       "NestJS",
