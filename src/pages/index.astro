@@ -2,6 +2,26 @@
 import IconMobile from "@assets/images/icon-mobile.svg";
 import IconDevelop from "@assets/images/icon-edit.svg";
 import IconPanel from "@assets/images/icon-monitor.svg";
+
+import SkillReact from "@assets/images/skill-react.svg";
+import SkillNext from "@assets/images/skill-next.svg";
+import SkillAngular from "@assets/images/skill-angular.svg";
+import SkillVue from "@assets/images/skill-vue.svg";
+import SkillNuxt from "@assets/images/skill-nuxt.svg";
+import SkillAstro from "@assets/images/skill-astro.svg";
+import SkillTypeScript from "@assets/images/skill-typescript.svg";
+import SkillJavaScript from "@assets/images/skill-javascript.svg";
+import SkillNest from "@assets/images/skill-nest.svg";
+import SkillReactNative from "@assets/images/skill-reactnative.svg";
+import SkillExpo from "@assets/images/skill-expo.svg";
+import SkillDrizzleORM from "@assets/images/skill-drizzleorm.svg";
+import SkillPrisma from "@assets/images/skill-prisma.svg";
+import SkillGraphQL from "@assets/images/skill-graphql.svg";
+import SkillPostgres from "@assets/images/skill-postgres.svg";
+import SkillSQLite from "@assets/images/skill-sqlite.svg";
+import SkillGit from "@assets/images/skill-git.svg";
+import SkillTailwind from "@assets/images/skill-tailwind.svg";
+
 import DataSkill from "@assets/data/skill.json";
 import DataService from "@assets/data/service.json";
 import DataServiceFa from "@assets/data/service.fa.json";
@@ -26,6 +46,49 @@ function getIconComponent(name: string): IconComponent | null {
       return null;
   }
 }
+
+function getSkillComponent(name: string): IconComponent | null {
+  switch (name) {
+    case "React":
+      return SkillReact;
+    case "Next":
+      return SkillNext;
+    case "Angular":
+      return SkillAngular;
+    case "Vue":
+      return SkillVue;
+    case "Nuxt":
+      return SkillNuxt;
+    case "Astro":
+      return SkillAstro;
+    case "TypeScript":
+      return SkillTypeScript;
+    case "JavaScript":
+      return SkillJavaScript;
+    case "Nest":
+      return SkillNest;
+    case "ReactNative":
+      return SkillReactNative;
+    case "Expo":
+      return SkillExpo;
+    case "DrizzleORM":
+      return SkillDrizzleORM;
+    case "Prisma":
+      return SkillPrisma;
+    case "GraphQL":
+      return SkillGraphQL;
+    case "Postgres":
+      return SkillPostgres;
+    case "SQLite":
+      return SkillSQLite;
+    case "Git":
+      return SkillGit;
+    case "Tailwind":
+      return SkillTailwind;
+    default:
+      return null;
+  }
+}
 ---
 
 <MainLayout title={t("nav.about")} description={t("site.description")}>
@@ -43,38 +106,41 @@ function getIconComponent(name: string): IconComponent | null {
     <h3 class="mt">{t("about.doing")}</h3>
 
     <ul class="service-list">
-      {
-        serviceData.map((item) => {
-          const Icon = getIconComponent(item.icon);
+      {serviceData.map((item) => {
+        const Icon = getIconComponent(item.icon);
 
-          return (
-            <li class="item">
-              <div class="icon-box"> {Icon && <Icon />}</div>
+        return (
+          <li class="item">
+            <div class="icon-box"> {Icon && <Icon />}</div>
 
-              <div class="content-box">
-                <h4 class="item-title">
-                  {item.title}{" "}
-                  {item.subTitle ? <small>{item.subTitle}</small> : null}
-                </h4>
+            <div class="content-box">
+              <h4 class="item-title">
+                {item.title}{" "}
+                {item.subTitle ? <small>{item.subTitle}</small> : null}
+              </h4>
 
-                <p class="item-text">{item.description}</p>
-              </div>
-            </li>
-          );
-        })
-      }
+              <p class="item-text">{item.description}</p>
+            </div>
+          </li>
+        );
+      })}
     </ul>
 
     <h3 class="mt">{t("about.skills")}</h3>
 
     <ul class="skill-list">
-      {
-        DataSkill.map((item) => (
+      {DataSkill.map((item) => {
+        const SkillIcon = getSkillComponent(item);
+
+        return (
           <li class="item">
-            <h4 class="title">{item}</h4>
+            <div class="icon-box">
+              {SkillIcon && <SkillIcon width="30" height="30" />}
+            </div>
+            <span class="title">{item}</span>
           </li>
-        ))
-      }
+        );
+      })}
     </ul>
   </article>
 </MainLayout>
@@ -149,11 +215,13 @@ function getIconComponent(name: string): IconComponent | null {
     .item {
       position: relative;
       display: flex;
-      flex-direction: row;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
+      gap: 5px;
       z-index: 1;
-      height: 30px;
+      min-width: 100px;
+      height: 80px;
       padding: 0 16px;
 
       &::before {
