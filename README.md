@@ -2,7 +2,9 @@
 
 This repository contains the source code for my personal website. Built with Astro, the site features both light and dark mode support. I've also implemented a custom Aurora background effect, which can be toggled on or off according to your preference.
 
-You can view the live site at: [https://nateghi.xyz/]
+You can view the live site at: [nateghi.xyz](https://nateghi.xyz/)
+
+<img width="800" height="auto" src="./public/screenshot.jpg" />
 
 ## Project Structure
 
